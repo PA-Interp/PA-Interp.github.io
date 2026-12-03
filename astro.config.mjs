@@ -1,4 +1,5 @@
 import { defineConfig } from "astro/config";
+import { existsSync } from "node:fs";
 import { readdir, readFile, writeFile } from "node:fs/promises";
 
 const repositoryName = process.env.GITHUB_REPOSITORY?.split("/")[1];
@@ -15,6 +16,22 @@ export default defineConfig({
   site,
   base,
   integrations: [{
+    // Project pages live in public/<name>/index.html. The deployed site serves them at /<name>/, but the dev
+    // server answers 404 for a folder in public/, so point folder addresses at their index.html here.
+    name: "public-folder-index",
+    hooks: {
+      "astro:server:setup": ({ server }) => {
+        server.middlewares.use((req, _res, next) => {
+          const [path, query] = (req.url ?? "").split("?");
+          const isFolder = path.endsWith("/") && path !== "/" && !path.includes("..");
+          if (isFolder && existsSync(new URL(`./public${path}index.html`, import.meta.url))) {
+            req.url = `${path}index.html${query ? `?${query}` : ""}`;
+          }
+          next();
+        });
+      }
+    }
+  }, {
     name: "goatcounter",
     hooks: {
       "astro:build:done": async ({ dir }) => {
