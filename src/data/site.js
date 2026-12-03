@@ -10,6 +10,7 @@ export const site = {
   piHomepage: "https://lijie-hu.github.io/",
   nav: [
     { label: "Research", href: "/research/" },
+    { label: "ISD", href: "/isd/" },
     { label: "Publications", href: "/publications/" },
     { label: "Projects", href: "/projects/" },
     { label: "People", href: "/team/" },

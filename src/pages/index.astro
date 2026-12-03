@@ -3,7 +3,10 @@ import { Picture } from "astro:assets";
 import campusPhoto from "../assets/home/mbzuai-campus.jpg";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import NewsList from "../components/NewsList.astro";
+import PlatformBanner from "../components/PlatformBanner.astro";
 import PublicationEntry from "../components/PublicationEntry.astro";
+import { platforms } from "../data/platforms.js";
+import { projects } from "../data/projects.js";
 import { researchAreas } from "../data/researchAreas.js";
 import { site, withBase } from "../data/site.js";
 import publications from "../data/publications.json";
@@ -29,6 +32,22 @@ const selectedPublications = publications
         <p>We are recruiting PhD students for Fall 2027. See <a href={withBase("/join-us/")}>Join Us</a>.</p>
       </div>
     </section>
+
+    {platforms.map((platform) => (
+      <section class="section">
+        <div class="section-head">
+          <h2>Platform</h2>
+          <a href={withBase(platform.href)}>Open {platform.title} →</a>
+        </div>
+        <PlatformBanner platform={platform} />
+        <p class="platform-note">
+          {platform.description}
+          {projects.filter((project) => project.platform === platform.id).map((project) => (
+            <span> Project: <a href={withBase(project.href)}>{project.title}</a>.</span>
+          ))}
+        </p>
+      </section>
+    ))}
 
     <section class="section">
       <div class="section-head">
@@ -125,6 +144,11 @@ const selectedPublications = publications
 
   .prose {
     font-size: 1.06rem;
+    max-width: 70ch;
+  }
+
+  .platform-note {
+    margin-top: 0.9rem;
     max-width: 70ch;
   }
 

@@ -1,46 +1,99 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PageHero from "../components/PageHero.astro";
+import PlatformBanner from "../components/PlatformBanner.astro";
+import { platforms } from "../data/platforms.js";
 import { projects } from "../data/projects.js";
 import { researchAreas } from "../data/researchAreas.js";
 import { withBase } from "../data/site.js";
 
 const areaTitle = (id: string) => researchAreas.find((area) => area.id === id)?.title;
+// A project belongs to a platform or stands alone. Platforms come first, each with its projects under it.
+const groups = platforms.map((platform) => ({
+  platform,
+  projects: projects.filter((project) => project.platform === platform.id)
+}));
+const standalone = projects.filter((project) => !platforms.some((platform) => platform.id === project.platform));
 ---
 
-<BaseLayout title="Projects" description="Research projects from PAI Lab at MBZUAI that have their own project pages.">
-  <PageHero title="Projects" lead="Larger research efforts from the lab, each with its own project page." />
+<BaseLayout title="Projects" description="Research platforms and projects from PAI Lab at MBZUAI.">
+  <PageHero title="Projects" lead="Our platform, and the projects under it." />
 
   <div class="container">
-    <ul class="projects">
-      {projects.map((project) => (
-        <li id={project.id}>
-          <a class="thumb" href={withBase(project.href)} tabindex="-1" aria-hidden="true">
-            <img src={withBase(project.image)} alt="" loading="lazy" decoding="async" />
-          </a>
-          <div>
-            <h2><a href={withBase(project.href)}>{project.title}</a></h2>
-            <p class="subtitle">{project.subtitle}</p>
-            <p class="description">{project.description}</p>
-            <p class="links">
-              <a href={withBase(project.href)}>[Project page]</a>
-              {areaTitle(project.area) && (
-                <span>
-                  · Research area: <a href={withBase(`/research/#${project.area}`)}>{areaTitle(project.area)}</a>
-                </span>
-              )}
-            </p>
-          </div>
-        </li>
-      ))}
-    </ul>
+    {groups.map(({ platform, projects: members }) => (
+      <section class="section" id={platform.id}>
+        <div class="section-head">
+          <h2>{platform.title}: {platform.name}</h2>
+          <a href={withBase(platform.href)}>Open {platform.title} →</a>
+        </div>
+        <PlatformBanner platform={platform} />
+        <p class="platform-note">{platform.description}</p>
+        <h3>Projects under {platform.title}</h3>
+        <ul class="projects">
+          {members.map((project) => (
+            <li id={project.id}>
+              <a class="thumb" href={withBase(project.href)} tabindex="-1" aria-hidden="true">
+                <img src={withBase(project.image)} alt="" loading="lazy" decoding="async" />
+              </a>
+              <div>
+                <h4><a href={withBase(project.href)}>{project.title}</a></h4>
+                <p class="subtitle">{project.subtitle}</p>
+                <p class="description">{project.description}</p>
+                <p class="links">
+                  <a href={withBase(project.href)}>[Project page]</a>
+                  {areaTitle(project.area) && (
+                    <span>
+                      · Research area: <a href={withBase(`/research/#${project.area}`)}>{areaTitle(project.area)}</a>
+                    </span>
+                  )}
+                </p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+
+    {standalone.length > 0 && (
+      <section class="section">
+        <div class="section-head"><h2>Other projects</h2></div>
+        <ul class="projects">
+          {standalone.map((project) => (
+            <li id={project.id}>
+              <a class="thumb" href={withBase(project.href)} tabindex="-1" aria-hidden="true">
+                <img src={withBase(project.image)} alt="" loading="lazy" decoding="async" />
+              </a>
+              <div>
+                <h4><a href={withBase(project.href)}>{project.title}</a></h4>
+                <p class="subtitle">{project.subtitle}</p>
+                <p class="description">{project.description}</p>
+                <p class="links"><a href={withBase(project.href)}>[Project page]</a></p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
   </div>
 </BaseLayout>
 
 <style>
+  .section:first-child {
+    margin-top: 2rem;
+  }
+
+  .platform-note {
+    margin-top: 0.9rem;
+    max-width: 68ch;
+  }
+
+  h3 {
+    margin-top: 2rem;
+  }
+
   .projects {
     list-style: none;
-    margin-top: 2rem;
+    margin-top: 1rem;
     padding: 0;
   }
 
@@ -71,11 +124,19 @@ const areaTitle = (id: string) => researchAreas.find((area) => area.id === id)?.
     width: 100%;
   }
 
-  h2 a {
+  h4 {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.25;
+    margin: 0;
+  }
+
+  h4 a {
     color: var(--text);
   }
 
-  h2 a:hover {
+  h4 a:hover {
     color: var(--accent);
   }
 
@@ -98,6 +159,10 @@ const areaTitle = (id: string) => researchAreas.find((area) => area.id === id)?.
     .projects > li {
       gap: 1rem;
       grid-template-columns: 6.5rem 1fr;
+    }
+
+    h4 {
+      font-size: 1.3rem;
     }
   }
 </style>

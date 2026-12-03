@@ -1,0 +1,112 @@
+---
+import { withBase } from "../data/site.js";
+
+interface Props {
+  platform: { title: string; name: string; tagline: string; href: string; art: string; marks: string };
+}
+
+const { platform } = Astro.props;
+const art = (width: number) => withBase(`${platform.art}-${width}.webp`);
+const mark = (file: string) => withBase(`${platform.marks}/${file}`);
+---
+
+<!-- The platform's own banner, in its own design: its picture at the right, its name at the left. The words are
+     SVG outlines from the platform's brand files, so this page does not need the platform's typeface. -->
+<a class="banner" href={withBase(platform.href)} aria-label={`${platform.title}: ${platform.name}. ${platform.tagline}`}>
+  <img
+    class="art"
+    src={art(1536)}
+    srcset={`${art(800)} 800w, ${art(1536)} 1536w`}
+    sizes="(max-width: 640px) 110vw, 590px"
+    width="1536"
+    height="864"
+    alt=""
+    loading="lazy"
+    decoding="async"
+  />
+  <span class="words">
+    <img class="word" src={mark("wordmark-ink.svg")} width="401" height="104" alt="" />
+    <img class="name" src={mark("name-ink.svg")} width="2528" height="136" alt="" />
+    <img class="tagline" src={mark("tagline-ink.svg")} width="3613" height="136" alt="" />
+  </span>
+</a>
+
+<style>
+  .banner {
+    aspect-ratio: 8 / 3;
+    background: #111013;
+    border-radius: 4px;
+    container-type: inline-size;
+    display: block;
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* The picture keeps its full height and stands at the right; its ground is the banner's own colour. */
+  .art {
+    height: 100%;
+    max-width: none;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: auto;
+  }
+
+  .words {
+    display: grid;
+    gap: 2.2cqw;
+    justify-items: start;
+    left: 5.5%;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .words img {
+    display: block;
+    width: auto;
+  }
+
+  .word {
+    height: 7.4cqw;
+  }
+
+  .name {
+    height: 1.72cqw;
+  }
+
+  .tagline {
+    height: 1.6cqw;
+  }
+
+  @media (max-width: 640px) {
+    .banner {
+      aspect-ratio: 16 / 10;
+    }
+
+    .banner::before {
+      background: linear-gradient(90deg, #111013 0%, rgba(17, 16, 19, 0.88) 46%, rgba(17, 16, 19, 0) 78%);
+      content: "";
+      inset: 0;
+      position: absolute;
+      z-index: 1;
+    }
+
+    .words {
+      gap: 3.4cqw;
+      z-index: 2;
+    }
+
+    .word {
+      height: 12cqw;
+    }
+
+    .name {
+      height: 3.1cqw;
+    }
+
+    .words .tagline {
+      display: none;
+    }
+  }
+</style>

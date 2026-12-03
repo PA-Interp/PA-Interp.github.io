@@ -1,0 +1,35 @@
+/* ISD design tokens: what every ISD page and every project under ISD shares.
+   A project keeps all of these and sets only its own colour line, in a file of its own (see riboloop.css). */
+
+:root {
+  /* Ground */
+  --ink: #111013;      /* the dark ground */
+  --ink-2: #18161b;    /* a card on ink */
+  --ink-3: #201e24;
+  --chalk: #F3F1EE;    /* words on ink, and the paper of the light pictures */
+  --paper: #FFFFFF;
+  --line: #34313a;     /* hairlines on ink */
+  --line-2: #4a4651;
+  --quiet: #ABA6B0;    /* quieter words on ink */
+
+  /* The colour line: one ramp, from pale to deep. Each project sets its own. These are ISD's, taken from RiboLoop. */
+  --ramp-1: #FED0D3;
+  --ramp-2: #F79097;
+  --ramp-3: #E26976;
+  --ramp-4: #CA4A5D;
+  --ramp-5: #AD3448;
+  --ramp-6: #8C2B3B;
+  --ramp: linear-gradient(90deg, var(--ramp-1), var(--ramp-2), var(--ramp-3), var(--ramp-4), var(--ramp-5), var(--ramp-6));
+  --accent: #D8606C;   /* the ramp's middle, for a filled chip */
+  --accent-2: #F8858D; /* lighter, for small words on ink */
+  --pale: var(--ramp-1);
+  --deep: var(--ramp-6);
+
+  /* Type: Inter. A name is medium; the word after a name, and running text, are regular. */
+  --font: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --weight-name: 500;
+  --weight-word: 400;
+
+  /* Shape */
+  --radius: 14px;
+}

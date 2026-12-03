@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ISD · Interpretability for Scientific Discovery</title>
+  <meta name="description" content="ISD is an open research platform. We find out what AI models learn from scientific data, test it, and use it to build better models." />
+  <meta name="theme-color" content="#111013" />
+  <link rel="canonical" href="https://pa-interp.github.io/isd/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ISD" />
+  <meta property="og:title" content="ISD · Interpretability for Scientific Discovery" />
+  <meta property="og:description" content="Understand AI. Discover Science. Advance Intelligence." />
+  <meta property="og:url" content="https://pa-interp.github.io/isd/" />
+  <meta property="og:image" content="https://pa-interp.github.io/isd/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="marks/favicon.svg" />
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="preload" as="image" type="image/webp" imagesrcset="art/lens-800.webp 800w, art/lens-1536.webp 1536w, art/lens-2560.webp 2560w" imagesizes="100vw" fetchpriority="high" />
+  <link rel="preload" as="font" type="font/woff2" href="fonts/inter-latin-500-normal.woff2" crossorigin />
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="isd.css" />
+  <script defer src="isd.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="wrap nav-inner">
+      <a class="nav-mark" href="#top"><img src="marks/wordmark-ink.svg" width="93" height="24" alt="ISD home" /></a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#idea">Idea</a>
+        <a href="#cycle">Cycle</a>
+        <a href="#biology">Biology</a>
+        <a href="#research">Research</a>
+        <a href="#platform">Platform</a>
+        <a href="#principles">Principles</a>
+      </nav>
+      <a class="btn btn-ghost btn-sm" href="../">PAI Lab</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-art">
+        <img src="art/lens-1536.webp" srcset="art/lens-800.webp 800w, art/lens-1536.webp 1536w, art/lens-2560.webp 2560w" sizes="100vw" width="2560" height="1440" fetchpriority="high"
+             alt="Ink drawings of a DNA helix, an RNA hairpin, a protein, a nucleosome, a chromosome, cells and a neural network. A ribbon winds through them and curls into two overlapping rings." />
+      </div>
+      <div class="hero-copy">
+        <p class="hero-name hero-in"><img src="marks/name-ink.svg" width="441" height="26" alt="Interpretability for Scientific Discovery" /></p>
+        <h1 class="hero-in" style="--d:1"><span>Understand AI.</span><span>Discover Science.</span><span>Advance Intelligence.</span></h1>
+        <p class="lede hero-in" style="--d:2">ISD is an open research platform. We find out what AI models learn from scientific data, test it, and use it to build better models.</p>
+        <div class="hero-cta hero-in" style="--d:3">
+          <a class="btn btn-light" href="#platform">See the platform <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7h9M8 3.5 11.5 7 8 10.5" /></svg></a>
+          <a class="btn btn-ghost" href="../riboloop/">Start with RiboLoop</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 THE IDEA -->
+    <section class="section" id="idea">
+      <div class="wrap idea-grid">
+        <div class="idea-text">
+          <p class="label reveal"><i>01</i>The idea</p>
+          <h2 class="h2 reveal">What has the model learned?</h2>
+          <p class="lede reveal">A model trained on millions of sequences learns how molecules pair, fold and work. That knowledge is hidden inside the model. Interpretability makes it readable, so scientists can check it and use it.</p>
+        </div>
+        <figure class="overlap reveal">
+          <img src="marks/symbol-ink.svg" width="420" height="280" alt="The ISD mark: two rings that overlap. The overlap is a lens." />
+          <dl>
+            <div><dt style="--c:#D85D6C">What the model learned</dt></div>
+            <div><dt style="--c:#FFDCDF; --f:#FFDCDF">What we can read</dt></div>
+            <div><dt style="--c:#FAA3AA">What science knows</dt></div>
+          </dl>
+        </figure>
+      </div>
+      <div class="wrap">
+        <div class="aims">
+          <div class="aim reveal"><h3 class="h3">Understand AI</h3></div>
+          <div class="aim reveal"><h3 class="h3">Build trust</h3></div>
+          <div class="aim reveal"><h3 class="h3">Advance science</h3></div>
+          <div class="aim reveal"><h3 class="h3">Improve AI</h3></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 THE CYCLE -->
+    <section class="section" id="cycle">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="label reveal"><i>02</i>The cycle</p>
+          <h2 class="h2 reveal">How it works</h2>
+        </div>
+        <div class="cycle reveal" id="cycle-widget">
+          <div class="cycle-figure">
+            <svg viewBox="0 0 520 520" role="img" aria-label="A ring with five steps in order: learning, understanding, discovery, validation, improvement, and back to learning.">
+              <circle class="cycle-track" cx="260" cy="260" r="190" />
+              <path class="cycle-arc" data-arc="0" d="M284.8 71.6A190 190 0 0 1 431.5 178.2" stroke="#FED0D3" />
+              <path class="cycle-arc" data-arc="1" d="M446.8 225.4A190 190 0 0 1 390.8 397.8" stroke="#F79097" />
+              <path class="cycle-arc" data-arc="2" d="M350.7 427.0A190 190 0 0 1 169.3 427.0" stroke="#E26976" />
+              <path class="cycle-arc" data-arc="3" d="M129.2 397.8A190 190 0 0 1 73.2 225.4" stroke="#CA4A5D" />
+              <path class="cycle-arc" data-arc="4" d="M88.5 178.2A190 190 0 0 1 235.2 71.6" stroke="#AD3448" />
+              <path class="cycle-tip" data-arc="0" transform="translate(431.5 178.2) rotate(64.5)" d="M-7 -5L1 0L-7 5" stroke="#FED0D3" />
+              <path class="cycle-tip" data-arc="1" transform="translate(390.8 397.8) rotate(136.5)" d="M-7 -5L1 0L-7 5" stroke="#F79097" />
+              <path class="cycle-tip" data-arc="2" transform="translate(169.3 427.0) rotate(208.5)" d="M-7 -5L1 0L-7 5" stroke="#E26976" />
+              <path class="cycle-tip" data-arc="3" transform="translate(73.2 225.4) rotate(280.5)" d="M-7 -5L1 0L-7 5" stroke="#CA4A5D" />
+              <path class="cycle-tip" data-arc="4" transform="translate(235.2 71.6) rotate(352.5)" d="M-7 -5L1 0L-7 5" stroke="#AD3448" />
+              <g class="cycle-node" data-node="0" transform="translate(260.0 70.0)"><circle r="28" class="hit" /><circle r="15" class="dot" stroke="#FED0D3" /><text y="5" text-anchor="middle">1</text></g>
+              <g class="cycle-node" data-node="1" transform="translate(440.7 201.3)"><circle r="28" class="hit" /><circle r="15" class="dot" stroke="#F79097" /><text y="5" text-anchor="middle">2</text></g>
+              <g class="cycle-node" data-node="2" transform="translate(371.7 413.7)"><circle r="28" class="hit" /><circle r="15" class="dot" stroke="#E26976" /><text y="5" text-anchor="middle">3</text></g>
+              <g class="cycle-node" data-node="3" transform="translate(148.3 413.7)"><circle r="28" class="hit" /><circle r="15" class="dot" stroke="#CA4A5D" /><text y="5" text-anchor="middle">4</text></g>
+              <g class="cycle-node" data-node="4" transform="translate(79.3 201.3)"><circle r="28" class="hit" /><circle r="15" class="dot" stroke="#AD3448" /><text y="5" text-anchor="middle">5</text></g>
+            </svg>
+            <div class="cycle-centre" aria-hidden="true"><b>01</b><strong>Learning</strong><span>A model learns from scientific data.</span></div>
+          </div>
+          <ol class="cycle-steps">
+            <li><button type="button" aria-current="step" data-text="A model learns from scientific data."><strong>Learning</strong></button></li>
+            <li><button type="button" data-text="We read what the model has learned."><strong>Understanding</strong></button></li>
+            <li><button type="button" data-text="Scientists turn it into ideas they can test."><strong>Discovery</strong></button></li>
+            <li><button type="button" data-text="Experiments test those ideas."><strong>Validation</strong></button></li>
+            <li><button type="button" data-text="What holds up goes back into training."><strong>Improvement</strong></button></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 BIOLOGY -->
+    <section class="section" id="biology">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="label reveal"><i>03</i>Biology</p>
+          <h2 class="h2 reveal">We start with biology, from the molecule to the cell.</h2>
+          <p class="lede reveal">Rings mark what the model found.</p>
+        </div>
+        <figure class="tile scales-strip reveal">
+          <img src="art/scales-1536.webp" srcset="art/scales-800.webp 800w, art/scales-1536.webp 1536w, art/scales-2560.webp 2560w" sizes="(min-width: 1240px) 1180px, 100vw" width="2560" height="1440" loading="lazy" decoding="async"
+               alt="One line that folds into a DNA helix, an RNA hairpin, a protein coil, a cell, and two overlapping rings." />
+        </figure>
+        <div class="levels">
+          <div class="level reveal">
+            <figure class="tile" style="--pos: 75% 50%">
+              <img src="art/dna-800.webp" srcset="art/dna-800.webp 800w, art/dna-1536.webp 1536w" sizes="(min-width: 1080px) 280px, (min-width: 620px) 50vw, 100vw" width="1536" height="864" loading="lazy" decoding="async" alt="A DNA double helix with a few base pairs marked in colour and ringed." />
+              <span class="chip">Planned</span>
+            </figure>
+            <small>Molecular · genomic</small>
+            <h3 class="h3">DNA</h3>
+          </div>
+          <a class="level reveal" href="../riboloop/">
+            <figure class="tile" style="--pos: 92% 50%">
+              <img src="art/rna-800.webp" srcset="art/rna-800.webp 800w, art/rna-1280.webp 1280w" sizes="(min-width: 1080px) 280px, (min-width: 620px) 50vw, 100vw" width="1280" height="720" loading="lazy" decoding="async" alt="A folded RNA with a few nucleotides marked in colour and ringed. This is RiboLoop's own picture." />
+              <span class="chip chip-live">Live · RiboLoop</span>
+            </figure>
+            <small>Molecular · genomic</small>
+            <h3 class="h3">RNA</h3>
+            <span class="more">Open RiboLoop →</span>
+          </a>
+          <div class="level reveal">
+            <figure class="tile" style="--pos: 90% 50%">
+              <img src="art/protein-800.webp" srcset="art/protein-800.webp 800w, art/protein-1536.webp 1536w" sizes="(min-width: 1080px) 280px, (min-width: 620px) 50vw, 100vw" width="1536" height="864" loading="lazy" decoding="async" alt="A folded protein chain with a few amino acids marked in colour and ringed." />
+              <span class="chip chip-dev">In research</span>
+            </figure>
+            <small>Molecular · protein</small>
+            <h3 class="h3">Protein</h3>
+          </div>
+          <div class="level reveal">
+            <figure class="tile" style="--pos: 85% 50%">
+              <img src="art/cell-800.webp" srcset="art/cell-800.webp 800w, art/cell-1536.webp 1536w" sizes="(min-width: 1080px) 280px, (min-width: 620px) 50vw, 100vw" width="1536" height="864" loading="lazy" decoding="async" alt="Many single cells, with a few groups marked in colour and ringed." />
+              <span class="chip">Planned</span>
+            </figure>
+            <small>Cellular</small>
+            <h3 class="h3">Single cell</h3>
+          </div>
+        </div>
+        <div class="tile horizon reveal">
+          <img src="art/horizon-1536.webp" srcset="art/horizon-800.webp 800w, art/horizon-1536.webp 1536w, art/horizon-2560.webp 2560w" sizes="(min-width: 1240px) 1180px, 100vw" width="2560" height="1440" loading="lazy" decoding="async"
+               alt="Ink drawings of a crystal lattice, an atom, a benzene ring, a pendulum, a prism, a snowflake, planetary orbits and a galaxy, with the same ribbon and rings." />
+          <div class="horizon-copy">
+            <p class="label">Later</p>
+            <h3>Physics, materials and more.</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 RESEARCH -->
+    <section class="section" id="research">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="label reveal"><i>04</i>Research</p>
+          <h2 class="h2 reveal">Five research directions</h2>
+        </div>
+        <div class="research">
+          <figure class="research-art reveal">
+            <div class="tile">
+              <img src="art/model-800.webp" srcset="art/model-800.webp 800w, art/model-1536.webp 1536w" sizes="(min-width: 900px) 460px, 100vw" width="1536" height="864" loading="lazy" decoding="async" alt="A neural network drawn in ink like a specimen, with a few units marked in colour and ringed." />
+            </div>
+          </figure>
+          <ol class="directions">
+            <li class="direction reveal">
+              <i>01</i>
+              <div>
+                <h3 class="h3">Scientific foundation models</h3>
+              </div>
+              <span class="chip chip-live">Live · RiboLoop</span>
+            </li>
+            <li class="direction reveal">
+              <i>02</i>
+              <div>
+                <h3 class="h3">Mechanistic interpretability</h3>
+              </div>
+              <span class="chip chip-live">Live · RiboLoop</span>
+            </li>
+            <li class="direction reveal">
+              <i>03</i>
+              <div>
+                <h3 class="h3">Scientific knowledge alignment</h3>
+              </div>
+              <span class="chip chip-dev">In research</span>
+            </li>
+            <li class="direction reveal">
+              <i>04</i>
+              <div>
+                <h3 class="h3">Interpretability-driven scientific discovery</h3>
+              </div>
+              <span class="chip">Planned</span>
+            </li>
+            <li class="direction reveal">
+              <i>05</i>
+              <div>
+                <h3 class="h3">Interpretability-driven learning</h3>
+              </div>
+              <span class="chip">Planned</span>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 PLATFORM -->
+    <section class="section" id="platform">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="label reveal"><i>05</i>Platform</p>
+          <h2 class="h2 reveal">Six modules, one platform</h2>
+        </div>
+        <div class="modules">
+          <article class="module reveal">
+            <div class="kv" style="--pos: 6% 58%; --zoom: 1.75">
+              <img src="art/scales-800.webp" srcset="art/scales-800.webp 800w, art/scales-1536.webp 1536w" sizes="(min-width: 1080px) 380px, (min-width: 620px) 50vw, 100vw" width="1536" height="864" loading="lazy" decoding="async" alt="" />
+              <div class="lockup"><img src="marks/wordmark-ink.svg" width="401" height="104" alt="ISD" /><span>Models</span></div>
+            </div>
+            <div class="module-body">
+              <h3>Model Hub</h3>
+              <span class="chip chip-dev">Starts with RiboLoop</span>
+            </div>
+          </article>
+          <article class="module reveal">
+            <div class="kv">
+              <img src="art/atlas-800.webp" srcset="art/atlas-800.webp 800w, art/atlas-1536.webp 1536w" sizes="(min-width: 1080px) 380px, (min-width: 620px) 50vw, 100vw" width="1536" height="864" loading="lazy" decoding="async" alt="" />
+              <div class="lockup"><img src="marks/wordmark-ink.svg" width="401" height="104" alt="ISD" /><span>Atlas</span></div>
+            </div>
+            <div class="module-body">
+              <h3>Concept Atlas</h3>
+              <span class="chip chip-dev">Starts with RNA</span>
+            </div>
+          </article>
+          <article class="module reveal">
+            <div class="kv">
+              <img src="art/lens-800.webp" srcset="art/lens-800.webp 800w, art/lens-1536.webp 1536w" sizes="(min-width: 1080px) 380px, (min-width: 620px) 50vw, 100vw" width="1536" height="864" loading="lazy" decoding="async" alt="" />
+              <div class="lockup"><img src="marks/wordmark-ink.svg" width="401" height="104" alt="ISD" /><span>Align</span></div>
+            </div>
+            <div class="module-body">
+              <h3>Scientific Interpreter</h3>
+              <span class="chip chip-dev">Starts with protein</span>
+            </div>
+          </article>
+          <article class="module reveal">
+            <div class="kv">
+              <img src="art/dna-800.webp" srcset="art/dna-800.webp 800w, art/dna-1536.webp 1536w" sizes="(min-width: 1080px) 380px, (min-width: 620px) 50vw, 100vw" width="1536" height="864" loading="lazy" decoding="async" alt="" />
+              <div class="lockup"><img src="marks/wordmark-ink.svg" width="401" height="104" alt="ISD" /><span>Discover</span></div>
+            </div>
+            <div class="module-body">
+              <h3>Discovery Lab</h3>
+              <span class="chip">Planned</span>
+            </div>
+          </article>
+          <article class="module reveal">
+            <div class="kv">
+              <img src="art/draft-800.webp" srcset="art/draft-800.webp 800w, art/draft-1536.webp 1536w" sizes="(min-width: 1080px) 380px, (min-width: 620px) 50vw, 100vw" width="1536" height="864" loading="lazy" decoding="async" alt="" />
+              <div class="lockup"><img src="marks/wordmark-ink.svg" width="401" height="104" alt="ISD" /><span>Design</span></div>
+            </div>
+            <div class="module-body">
+              <h3>Design Studio</h3>
+              <span class="chip">Planned</span>
+            </div>
+          </article>
+          <article class="module reveal">
+            <div class="kv" style="--pos: 100% 62%; --zoom: .84; --dx: -2%">
+              <img src="art/tray-800.webp" srcset="art/tray-800.webp 800w, art/tray-1536.webp 1536w" sizes="(min-width: 1080px) 380px, (min-width: 620px) 50vw, 100vw" width="1536" height="864" loading="lazy" decoding="async" alt="" />
+              <div class="lockup"><img src="marks/wordmark-ink.svg" width="401" height="104" alt="ISD" /><span>Bench</span></div>
+            </div>
+            <div class="module-body">
+              <h3>Evaluation Hub</h3>
+              <span class="chip">Planned</span>
+            </div>
+          </article>
+        </div>
+        <div class="shared reveal">
+          <h3 class="h3">One shared interface</h3>
+          <ul>
+            <li><small>01</small>Scientific data</li>
+            <li><small>02</small>Model representations</li>
+            <li><small>03</small>Concepts</li>
+            <li><small>04</small>Evidence</li>
+          </ul>
+        </div>
+
+        <div class="resources">
+          <h3 class="h2 reveal" style="font-size: clamp(28px, 3.2vw, 42px)">Shared resources</h3>
+          <div class="resources-list">
+            <div class="resource reveal"><h4>Model Registry</h4></div>
+            <div class="resource reveal"><h4>Scientific Concept Atlas</h4></div>
+            <div class="resource reveal"><h4>Scientific Evidence Registry</h4></div>
+            <div class="resource reveal"><h4>Open Scientific AI Toolkit</h4></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 PROJECTS -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="label reveal"><i>06</i>Projects</p>
+          <h2 class="h2 reveal">Flagship projects</h2>
+        </div>
+        <div class="flagships">
+          <a class="flagship reveal" href="../riboloop/">
+            <div class="kv">
+              <img src="art/riboloop-800.webp" srcset="art/riboloop-800.webp 800w, art/riboloop-1280.webp 1280w" sizes="(min-width: 900px) 580px, 100vw" width="1280" height="720" loading="lazy" decoding="async" alt="RiboLoop's key picture: ink drawings of RNA with one strand that ends in loops." />
+              <div class="mark"><img src="marks/riboloop-wordmark-ink.svg" width="609" height="128" alt="RiboLoop" /></div>
+            </div>
+            <div class="flagship-body">
+              <h3>RNA foundation models</h3>
+              <span class="chip chip-live">Live</span>
+              <span class="more">Open →</span>
+            </div>
+          </a>
+          <div class="flagship reveal">
+            <div class="kv" style="--zoom: .9">
+              <img src="art/plate-800.webp" srcset="art/plate-800.webp 800w, art/plate-1536.webp 1536w" sizes="(min-width: 900px) 580px, 100vw" width="1536" height="864" loading="lazy" decoding="async" alt="A folded protein chain with three groups of amino acids marked and ringed. A line runs from each ring to a blank label card." />
+              <div class="mark long"><b>Protein-human<br /><span>language alignment</span></b></div>
+            </div>
+            <div class="flagship-body">
+              <span class="chip chip-dev">In research</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 PRINCIPLES -->
+    <section class="section" id="principles">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="label reveal"><i>07</i>Principles</p>
+          <h2 class="h2 reveal">Four levels of evidence</h2>
+        </div>
+        <ol class="ladder">
+          <li class="rung reveal" style="--c:#FED0D3; --p:25">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><circle class="base" cx="20" cy="20" r="15.9" /><circle class="fill" cx="20" cy="20" r="15.9" pathLength="100" /></svg>
+            <h3 class="h3">Model prediction</h3>
+          </li>
+          <li class="rung reveal" style="--c:#F79097; --p:50">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><circle class="base" cx="20" cy="20" r="15.9" /><circle class="fill" cx="20" cy="20" r="15.9" pathLength="100" /></svg>
+            <h3 class="h3">Association</h3>
+          </li>
+          <li class="rung reveal" style="--c:#E26976; --p:75">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><circle class="base" cx="20" cy="20" r="15.9" /><circle class="fill" cx="20" cy="20" r="15.9" pathLength="100" /></svg>
+            <h3 class="h3">Causal evidence</h3>
+          </li>
+          <li class="rung reveal" style="--c:#D8606C; --p:100">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><circle class="base" cx="20" cy="20" r="15.9" /><circle class="fill" cx="20" cy="20" r="15.9" pathLength="100" /></svg>
+            <h3 class="h3">Validated by experiment</h3>
+          </li>
+        </ol>
+        <ul class="principles">
+          <li class="reveal">Scientific rigor</li>
+          <li class="reveal">Faithfulness</li>
+          <li class="reveal">Generalization</li>
+          <li class="reveal">Transparency</li>
+          <li class="reveal">Openness</li>
+          <li class="reveal">Scientific utility</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 08 AUDIENCE -->
+    <section class="section" id="audience">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="label reveal"><i>08</i>Audience</p>
+          <h2 class="h2 reveal">Who it is for</h2>
+        </div>
+        <ul class="audience">
+          <li class="reveal">AI researchers</li>
+          <li class="reveal">Computational scientists</li>
+          <li class="reveal">Experimental scientists</li>
+          <li class="reveal">Research institutions</li>
+          <li class="reveal">Biotechnology researchers</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="closing" id="ambition">
+      <img src="art/atlas-1536.webp" srcset="art/atlas-800.webp 800w, art/atlas-1536.webp 1536w, art/atlas-2560.webp 2560w" sizes="100vw" width="2560" height="1440" loading="lazy" decoding="async" alt="" />
+      <div class="wrap">
+        <img class="sym reveal" src="marks/symbol-ink.svg" width="69" height="46" alt="" />
+        <blockquote class="reveal">We use AI to advance science, and <em>science to advance AI.</em></blockquote>
+        <div class="hero-cta reveal">
+          <a class="btn btn-light" href="mailto:pai.interp@gmail.com">Work with us</a>
+          <a class="btn btn-ghost" href="../riboloop/">Start with RiboLoop</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <img src="marks/wordmark-ink.svg" width="100" height="26" alt="ISD" />
+        <p class="fine">ISD is an open research initiative of PAI Lab at MBZUAI. Drawings made with an image model.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="../">PAI Lab</a>
+        <a href="../riboloop/">RiboLoop</a>
+        <a href="../publications/">Publications</a>
+        <a href="mailto:pai.interp@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

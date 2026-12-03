@@ -9,6 +9,8 @@ export const projects = [
     image: "/assets/projects/riboloop.webp",
     imageAlt: "Ribbon render of a tRNA structure (PDB 1EHZ)",
     // Research area id from researchAreas.js; the project is also listed under that area.
-    area: "science"
+    area: "science",
+    // Platform id from platforms.js; the project is listed under that platform.
+    platform: "isd"
   }
 ];
