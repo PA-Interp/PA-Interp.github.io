@@ -41,9 +41,8 @@ const selectedPublications = publications
         </div>
         <PlatformBanner platform={platform} />
         <p class="platform-note">
-          {platform.description}
           {projects.filter((project) => project.platform === platform.id).map((project) => (
-            <span> Project: <a href={withBase(project.href)}>{project.title}</a>.</span>
+            <span>Project: <a href={withBase(project.href)}>{project.title}</a>. </span>
           ))}
         </p>
       </section>

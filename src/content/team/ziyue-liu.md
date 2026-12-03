@@ -10,10 +10,10 @@ researchTags:
   - "Science"
   - "Foundations"
 representativeWork: "Scientific modeling and explainable AI applications"
-bio: "Ziyue‘s research interests span the broad fields of machine learning and neural networks, with a particular focus on generative AI, multi-modal understanding, explainability, neuro-symbolic and continual learning"
+bio: "Ziyue’s research interests span the broad fields of machine learning and neural networks, with a particular focus on generative AI, multi-modal understanding, explainability, neuro-symbolic and continual learning"
 order: 8
 alumni: true
 nowAt: "Politecnico di Torino"
 ---
 
-Ziyue‘s research interests span the broad fields of machine learning and neural networks, with a particular focus on generative AI, multi-modal understanding, explainability, neuro-symbolic and continual learning
+Ziyue’s research interests span the broad fields of machine learning and neural networks, with a particular focus on generative AI, multi-modal understanding, explainability, neuro-symbolic and continual learning

@@ -6,7 +6,6 @@ export const platforms = [
     title: "ISD",
     name: "Interpretability for Scientific Discovery",
     tagline: "Understand AI. Discover Science. Advance Intelligence.",
-    description: "The lab's platform for interpretability in science.",
     href: "/isd/",
     // The banner's picture (as <art>-<width>.webp) and the folder with the wordmark, name and tagline as SVG.
     art: "/isd/art/lens",

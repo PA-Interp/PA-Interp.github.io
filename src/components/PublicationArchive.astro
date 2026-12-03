@@ -43,7 +43,7 @@ const capitalize = (value: string) => value.charAt(0).toUpperCase() + value.slic
       </select>
     </label>
     <label>
-      Has
+      Links
       <select data-filter="artifact">
         <option value="">Any</option>
         {artifacts.map((artifact) => <option value={artifact}>{capitalize(artifact)}</option>)}

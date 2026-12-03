@@ -17,7 +17,7 @@ const standalone = projects.filter((project) => !platforms.some((platform) => pl
 ---
 
 <BaseLayout title="Projects" description="Research platforms and projects from PAI Lab at MBZUAI.">
-  <PageHero title="Projects" lead="Our platform, and the projects under it." />
+  <PageHero title="Projects" />
 
   <div class="container">
     {groups.map(({ platform, projects: members }) => (
@@ -27,7 +27,6 @@ const standalone = projects.filter((project) => !platforms.some((platform) => pl
           <a href={withBase(platform.href)}>Open {platform.title} →</a>
         </div>
         <PlatformBanner platform={platform} />
-        <p class="platform-note">{platform.description}</p>
         <h3>Projects under {platform.title}</h3>
         <ul class="projects">
           {members.map((project) => (
@@ -80,11 +79,6 @@ const standalone = projects.filter((project) => !platforms.some((platform) => pl
 <style>
   .section:first-child {
     margin-top: 2rem;
-  }
-
-  .platform-note {
-    margin-top: 0.9rem;
-    max-width: 68ch;
   }
 
   h3 {

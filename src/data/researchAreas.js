@@ -31,7 +31,7 @@ export const researchAreas = [
     why:
       "Interpretability becomes actionable only when researchers and practitioners can run, compare, and extend methods in repeatable workflows.",
     approach:
-      "We build benchmarks, pipelines, tooling, and service patterns for repeatable explanation workflows and interpretable model monitoring.",
+      "We build benchmarks, pipelines, tools, and services for repeatable explanation workflows and interpretable model monitoring.",
     tags: ["tooling", "benchmarks", "reproducibility", "deployment"],
     connectsTo: ["large-models", "interactive"]
   },
@@ -41,7 +41,7 @@ export const researchAreas = [
     shortTitle: "Interaction",
     question: "How should humans query, evaluate, refine, and act on explanations?",
     why:
-      "Explanations should support decisions, debugging, and co-adaptation rather than remain static model artifacts.",
+      "Explanations should support decisions, debugging, and co-adaptation.",
     approach:
       "We design human-in-the-loop interfaces, feedback protocols, evaluation tasks, and decision workflows that turn interpretability into action.",
     tags: ["human feedback", "decision support", "interfaces", "evaluation"],
@@ -53,9 +53,9 @@ export const researchAreas = [
     shortTitle: "Science",
     question: "How can interpretability support scientific discovery and hypothesis generation?",
     why:
-      "Scientific users need explanations that can become evidence, guide experiments, and expose model-supported hypotheses.",
+      "Scientific users need explanations that can become evidence, guide experiments, and suggest hypotheses.",
     approach:
-      "We apply PAI methods to protein language models, healthcare, autonomous systems, material science, and other discovery settings.",
+      "We apply PAI methods to protein language models, healthcare, autonomous systems, materials science, and other discovery settings.",
     tags: ["protein", "healthcare", "discovery", "hypotheses"],
     connectsTo: ["large-models", "interactive"]
   }

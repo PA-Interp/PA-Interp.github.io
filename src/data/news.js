@@ -31,28 +31,27 @@ export const newsItems = [
     date: "2026-05",
     type: "Paper",
     title: "One paper accepted at TMLR",
-    text: "A new TMLR paper extends the lab's work on provable and actionable explanations.",
+    text: "Extends the lab's work on provable and actionable explanations.",
     href: "/publications/?venue=TMLR"
   },
   {
     date: "2026-04",
     type: "Paper",
     title: "Eight papers accepted at ICML 2026",
-    text: "Congratulations to all students and co-authors on a broad set of ICML 2026 results.",
+    text: "Congratulations to all students and co-authors.",
     href: "/publications/?year=2026&venue=ICML"
   },
   {
     date: "2026-04",
     type: "Paper",
     title: "Three papers accepted at ACL 2026",
-    text: "The accepted work spans large model behavior, safety, and representation analysis.",
+    text: "The papers cover model behavior, safety, and representation analysis.",
     href: "/publications/?year=2026&venue=ACL"
   },
   {
     date: "2026-02",
     type: "Service",
     title: "Lijie Hu serves as Action Editor of DMLR",
-    text: "PAI contributes to the research community through editorial and reviewing service.",
     href: "https://data.mlr.press/"
   },
   {
@@ -65,8 +64,7 @@ export const newsItems = [
   {
     date: "2025-11",
     type: "Service",
-    title: "Area Chair for ICML",
-    text: "Lijie Hu will serve as an Area Chair for ICML.",
+    title: "Lijie Hu serves as Area Chair for ICML",
     href: "https://icml.cc/"
   },
   {
