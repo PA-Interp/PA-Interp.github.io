@@ -1,5 +1,12 @@
 export const newsItems = [
   {
+    date: "2026-12",
+    type: "Release",
+    title: "RiboLoop released: a parameter-efficient, interpretable RNA foundation model",
+    text: "The preprint is on arXiv, and the code, models, datasets and a demo are public.",
+    href: "/riboloop/"
+  },
+  {
     date: "2026-09",
     type: "Paper",
     title: "Two papers accepted at NeurIPS 2026",

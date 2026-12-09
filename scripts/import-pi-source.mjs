@@ -1,4 +1,4 @@
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 
 const PUBLICATION_URL =
   "https://raw.githubusercontent.com/lijie-hu/lijie-hu.github.io/refs/heads/master/_pages/publication.md";
@@ -401,6 +401,13 @@ async function main() {
     };
     await Promise.all(Array.from({ length: 4 }, worker));
   }
+
+  // Entries added by hand (classificationSource "manual": a paper the PI's page does not list yet, such as a new
+  // preprint) are kept until the PI's page lists the same title.
+  const titleKey = (title) => title.toLowerCase().replace(/[^a-z0-9]+/g, "");
+  const imported = new Set(publications.map((publication) => titleKey(publication.title)));
+  const existing = await readFile("src/data/publications.json", "utf8").then(JSON.parse).catch(() => []);
+  publications.push(...existing.filter((publication) => publication.classificationSource === "manual" && !imported.has(titleKey(publication.title))));
 
   publications.sort((a, b) => b.year - a.year || a.sourceOrder - b.sourceOrder);
   await mkdir("src/data", { recursive: true });
