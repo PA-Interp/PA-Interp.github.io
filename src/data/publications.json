@@ -285,6 +285,77 @@
     "notes": ""
   },
   {
+    "id": "2027-solar-driven-evapofiltration-enables-co-production-of-lithium-and-freshwater-from-extreme-brines",
+    "title": "Solar-driven evapofiltration enables co-production of lithium and freshwater from extreme brines.",
+    "authors": "Honglang Lu, Jiahao Zhang, Xingxiang Li, Jing Li, Yishuo Huang, Xiaoqin Zhong, Qingliang Liu, Lijie Hu, Zongyao Zhou, Jun Ma.",
+    "authorsHtml": "Honglang Lu, <span class=\"mentored-author\">Jiahao Zhang</span>, Xingxiang Li, Jing Li, Yishuo Huang, Xiaoqin Zhong, Qingliang Liu, <strong>Lijie Hu</strong>, Zongyao Zhou, Jun Ma.",
+    "mentoredAuthors": [
+      "Jiahao Zhang"
+    ],
+    "venue": "Water Research.",
+    "venueShort": "Water Research",
+    "year": 2027,
+    "type": "Journal Papers",
+    "abstract": "",
+    "summary": "Combines solar evaporation and nanofiltration to recover lithium and fresh water from concentrated brines.",
+    "primaryTopic": "XAI for Science",
+    "secondaryTopics": [],
+    "tags": [
+      "XAI for Science",
+      "Water Research",
+      "paper"
+    ],
+    "links": [
+      {
+        "label": "Link",
+        "type": "paper",
+        "url": "https://doi.org/10.1016/j.watres.2026.127339"
+      }
+    ],
+    "artifacts": [
+      "paper"
+    ],
+    "sourceOrder": 9,
+    "representative": false,
+    "classificationSource": "manual",
+    "classificationConfidence": "high",
+    "needsReview": false,
+    "notes": ""
+  },
+  {
+    "id": "2027-concept-mediation-enables-robust-fine-grained-visual-understanding",
+    "title": "Concept Mediation Enables Robust Fine-Grained Visual Understanding.",
+    "authors": "Xinyue Xu, Yueying Hu, Hualiang Wang, Lijie Hu, Weiyang Liu, Adrian Weller, Xiaomeng Li.",
+    "authorsHtml": "Xinyue Xu, Yueying Hu, Hualiang Wang, <strong>Lijie Hu</strong>, Weiyang Liu, Adrian Weller, Xiaomeng Li.",
+    "mentoredAuthors": [],
+    "venue": "Transactions on Machine Learning Research (TMLR).",
+    "venueShort": "TMLR",
+    "year": 2027,
+    "type": "Journal Papers",
+    "abstract": "",
+    "summary": "Uses visual attributes extracted from images to guide fine-grained classification by vision-language models.",
+    "primaryTopic": "Useful XAI in Large Models",
+    "secondaryTopics": [],
+    "tags": [
+      "Useful XAI in Large Models",
+      "TMLR"
+    ],
+    "links": [
+      {
+        "label": "Source",
+        "type": "source",
+        "url": "https://lijie-hu.github.io/publications/"
+      }
+    ],
+    "artifacts": [],
+    "sourceOrder": 10,
+    "representative": false,
+    "classificationSource": "manual",
+    "classificationConfidence": "high",
+    "needsReview": false,
+    "notes": ""
+  },
+  {
     "id": "2026-riboloop-a-parameter-efficient-and-interpretable-rna-foundation-model",
     "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model.",
     "authors": "Jiahao Zhang* , Shiyu Jiang*, Xinyue Xu, Jiayuan Ding, Hao Wang, Mohsen Guizani, Fakhreddine (Fakhri) Karray, Le Song, Chenglong Li, Adrian Weller, Yanjun Li†, Lijie Hu† .",
