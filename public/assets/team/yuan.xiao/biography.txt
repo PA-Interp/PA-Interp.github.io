@@ -1,1 +1,0 @@
-Yuan studies neural network verification, watermarking for code datasets, and defenses against backdoor attacks.

@@ -10,8 +10,5 @@ researchTags:
   - "Foundations"
   - "Systems"
 representativeWork: "Neural network verification and code dataset watermarking"
-bio: "Yuan studies neural network verification, watermarking for code datasets, and defenses against backdoor attacks."
 order: 15
 ---
-
-Yuan studies neural network verification, watermarking for code datasets, and defenses against backdoor attacks.
