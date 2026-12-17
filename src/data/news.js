@@ -1,6 +1,13 @@
 export const newsItems = [
   {
     date: "2026-12",
+    type: "Paper",
+    title: "🎉 Eight papers have been accepted at ICLR 2027!",
+    text: "Congratulations to all the students and collaborators!",
+    href: "/publications/?year=2027&venue=ICLR"
+  },
+  {
+    date: "2026-12",
     type: "Release",
     title: "RiboLoop released: a parameter-efficient, interpretable RNA foundation model",
     text: "The preprint is on arXiv, and the code, models, datasets and a demo are public.",

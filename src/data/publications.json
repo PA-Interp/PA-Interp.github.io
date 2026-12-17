@@ -1,5 +1,290 @@
 [
   {
+    "id": "2027-structmuon-compact-core-communication-by-reusing-muon-history-subspaces",
+    "title": "StructMuon: Compact Core Communication by Reusing Muon History Subspaces.",
+    "authors": "Luqing Wang , Luyao Guo, Lijie Hu .",
+    "authorsHtml": "<span class=\"mentored-author\">Luqing Wang</span>, Luyao Guo, <strong>Lijie Hu</strong>.",
+    "mentoredAuthors": [
+      "Luqing Wang"
+    ],
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR 2027).",
+    "venueShort": "ICLR",
+    "year": 2027,
+    "type": "Conference Papers",
+    "abstract": "",
+    "summary": "StructMuon reuses subspaces from Muon’s optimization history to reduce communication.",
+    "primaryTopic": "Systems for XAI",
+    "secondaryTopics": [],
+    "tags": [
+      "Systems for XAI",
+      "ICLR"
+    ],
+    "links": [
+      {
+        "label": "Source",
+        "type": "source",
+        "url": "https://lijie-hu.github.io/publications/"
+      }
+    ],
+    "artifacts": [],
+    "sourceOrder": 1,
+    "representative": false,
+    "classificationSource": "title",
+    "classificationConfidence": "low",
+    "needsReview": true,
+    "notes": ""
+  },
+  {
+    "id": "2027-behavioral-requirements-for-llm-unlearning-indistinguishability-and-admissibility",
+    "title": "Behavioral Requirements for LLM Unlearning: Indistinguishability and Admissibility.",
+    "authors": "Luqing Wang , Luyao Guo, Hongji Li , Lijie Hu .",
+    "authorsHtml": "<span class=\"mentored-author\">Luqing Wang</span>, Luyao Guo, <span class=\"mentored-author\">Hongji Li</span>, <strong>Lijie Hu</strong>.",
+    "mentoredAuthors": [
+      "Luqing Wang",
+      "Hongji Li"
+    ],
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR 2027).",
+    "venueShort": "ICLR",
+    "year": 2027,
+    "type": "Conference Papers",
+    "abstract": "",
+    "summary": "Examines indistinguishability and admissibility as behavioral requirements for language model unlearning.",
+    "primaryTopic": "Useful XAI in Large Models",
+    "secondaryTopics": [],
+    "tags": [
+      "Useful XAI in Large Models",
+      "ICLR"
+    ],
+    "links": [
+      {
+        "label": "Source",
+        "type": "source",
+        "url": "https://lijie-hu.github.io/publications/"
+      }
+    ],
+    "artifacts": [],
+    "sourceOrder": 2,
+    "representative": false,
+    "classificationSource": "title",
+    "classificationConfidence": "medium",
+    "needsReview": false,
+    "notes": ""
+  },
+  {
+    "id": "2027-in-context-learning-operates-as-concept-subspace-learning",
+    "title": "In-Context Learning Operates as Concept Subspace Learning.",
+    "authors": "Wei Tang , Xinyan Jiang , Fakhri Karray, Lijie Hu .",
+    "authorsHtml": "<span class=\"mentored-author\">Wei Tang</span>, <span class=\"mentored-author\">Xinyan Jiang</span>, Fakhri Karray, <strong>Lijie Hu</strong>.",
+    "mentoredAuthors": [
+      "Wei Tang",
+      "Xinyan Jiang"
+    ],
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR 2027).",
+    "venueShort": "ICLR",
+    "year": 2027,
+    "type": "Conference Papers",
+    "abstract": "",
+    "summary": "Studies how models learn concept subspaces from examples in context.",
+    "primaryTopic": "Useful XAI in Large Models",
+    "secondaryTopics": [],
+    "tags": [
+      "Useful XAI in Large Models",
+      "ICLR"
+    ],
+    "links": [
+      {
+        "label": "Source",
+        "type": "source",
+        "url": "https://lijie-hu.github.io/publications/"
+      }
+    ],
+    "artifacts": [],
+    "sourceOrder": 3,
+    "representative": false,
+    "classificationSource": "title",
+    "classificationConfidence": "low",
+    "needsReview": true,
+    "notes": ""
+  },
+  {
+    "id": "2027-cleanvideo-adaptive-subspace-intervention-for-text-to-video-concept-erasure",
+    "title": "CleanVideo: Adaptive Subspace Intervention for Text-to-Video Concept Erasure.",
+    "authors": "Junchi Liao* , Hongji Li* , Wenrui Zhou, Lijie Hu .",
+    "authorsHtml": "<span class=\"mentored-author\">Junchi Liao*</span>, <span class=\"mentored-author\">Hongji Li*</span>, Wenrui Zhou, <strong>Lijie Hu</strong>.",
+    "mentoredAuthors": [
+      "Junchi Liao",
+      "Hongji Li"
+    ],
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR 2027).",
+    "venueShort": "ICLR",
+    "year": 2027,
+    "type": "Conference Papers",
+    "abstract": "",
+    "summary": "CleanVideo uses adaptive subspace interventions to erase concepts from text-to-video models.",
+    "primaryTopic": "Useful XAI in Large Models",
+    "secondaryTopics": [],
+    "tags": [
+      "Useful XAI in Large Models",
+      "ICLR"
+    ],
+    "links": [
+      {
+        "label": "Source",
+        "type": "source",
+        "url": "https://lijie-hu.github.io/publications/"
+      }
+    ],
+    "artifacts": [],
+    "sourceOrder": 4,
+    "representative": false,
+    "classificationSource": "title",
+    "classificationConfidence": "low",
+    "needsReview": true,
+    "notes": ""
+  },
+  {
+    "id": "2027-coarse-to-fine-neuron-path-discovery-for-interpretable-vision-transformers",
+    "title": "Coarse-to-Fine Neuron-Path Discovery for Interpretable Vision Transformers.",
+    "authors": "Jiahao Zhang , Wenshuo Dong, Jie Li, Wei Tang , Lijie Hu .",
+    "authorsHtml": "<span class=\"mentored-author\">Jiahao Zhang</span>, Wenshuo Dong, Jie Li, <span class=\"mentored-author\">Wei Tang</span>, <strong>Lijie Hu</strong>.",
+    "mentoredAuthors": [
+      "Jiahao Zhang",
+      "Wei Tang"
+    ],
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR 2027).",
+    "venueShort": "ICLR",
+    "year": 2027,
+    "type": "Conference Papers",
+    "abstract": "",
+    "summary": "Traces neuron paths from coarse to fine to interpret vision transformers.",
+    "primaryTopic": "Useful XAI in Large Models",
+    "secondaryTopics": [],
+    "tags": [
+      "Useful XAI in Large Models",
+      "ICLR"
+    ],
+    "links": [
+      {
+        "label": "Source",
+        "type": "source",
+        "url": "https://lijie-hu.github.io/publications/"
+      }
+    ],
+    "artifacts": [],
+    "sourceOrder": 5,
+    "representative": false,
+    "classificationSource": "title",
+    "classificationConfidence": "medium",
+    "needsReview": false,
+    "notes": ""
+  },
+  {
+    "id": "2027-suppression-or-relocation-safe-anchored-relocation-for-llm-unlearning",
+    "title": "Suppression or Relocation? Safe-Anchored Relocation for LLM Unlearning.",
+    "authors": "Peng Cui , Xiaotian Lin, Hongcheng Gao, Luqing Wang , Yuyu Luo, Lijie Hu .",
+    "authorsHtml": "<span class=\"mentored-author\">Peng Cui</span>, Xiaotian Lin, Hongcheng Gao, <span class=\"mentored-author\">Luqing Wang</span>, Yuyu Luo, <strong>Lijie Hu</strong>.",
+    "mentoredAuthors": [
+      "Peng Cui",
+      "Luqing Wang"
+    ],
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR 2027).",
+    "venueShort": "ICLR",
+    "year": 2027,
+    "type": "Conference Papers",
+    "abstract": "",
+    "summary": "Investigates whether language model unlearning suppresses or relocates information and proposes safe-anchored relocation.",
+    "primaryTopic": "Useful XAI in Large Models",
+    "secondaryTopics": [],
+    "tags": [
+      "Useful XAI in Large Models",
+      "ICLR"
+    ],
+    "links": [
+      {
+        "label": "Source",
+        "type": "source",
+        "url": "https://lijie-hu.github.io/publications/"
+      }
+    ],
+    "artifacts": [],
+    "sourceOrder": 6,
+    "representative": false,
+    "classificationSource": "title",
+    "classificationConfidence": "medium",
+    "needsReview": false,
+    "notes": ""
+  },
+  {
+    "id": "2027-cabm-efficient-concept-augmentation-for-interpretable-deep-models",
+    "title": "CABM: Efficient Concept Augmentation for Interpretable Deep Models.",
+    "authors": "Hongbin Lin , Xinyue Xu, Juangui Xu, Ziye Chen, Yi Lu, Lijie Hu .",
+    "authorsHtml": "<span class=\"mentored-author\">Hongbin Lin</span>, Xinyue Xu, Juangui Xu, Ziye Chen, Yi Lu, <strong>Lijie Hu</strong>.",
+    "mentoredAuthors": [
+      "Hongbin Lin"
+    ],
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR 2027).",
+    "venueShort": "ICLR",
+    "year": 2027,
+    "type": "Conference Papers",
+    "abstract": "",
+    "summary": "CABM augments concepts to make deep models more interpretable.",
+    "primaryTopic": "Theoretical Foundations of Usable XAI",
+    "secondaryTopics": [],
+    "tags": [
+      "Theoretical Foundations of Usable XAI",
+      "ICLR"
+    ],
+    "links": [
+      {
+        "label": "Source",
+        "type": "source",
+        "url": "https://lijie-hu.github.io/publications/"
+      }
+    ],
+    "artifacts": [],
+    "sourceOrder": 7,
+    "representative": false,
+    "classificationSource": "title",
+    "classificationConfidence": "low",
+    "needsReview": true,
+    "notes": ""
+  },
+  {
+    "id": "2027-d-scope-decomposing-and-steering-diffusion-transformers-with-sparse-autoencoders",
+    "title": "D-Scope: Decomposing and Steering Diffusion Transformers with Sparse Autoencoders.",
+    "authors": "Xinyue Xu*, Jiahao Zhang* , Lijie Hu† , Peter Hase, Hao Wang†.",
+    "authorsHtml": "Xinyue Xu*, <span class=\"mentored-author\">Jiahao Zhang*</span>, <strong>Lijie Hu†</strong>, Peter Hase, Hao Wang†.",
+    "mentoredAuthors": [
+      "Jiahao Zhang"
+    ],
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR 2027).",
+    "venueShort": "ICLR",
+    "year": 2027,
+    "type": "Conference Papers",
+    "abstract": "",
+    "summary": "D-Scope uses sparse autoencoders to decompose and steer diffusion transformers.",
+    "primaryTopic": "Useful XAI in Large Models",
+    "secondaryTopics": [],
+    "tags": [
+      "Useful XAI in Large Models",
+      "ICLR"
+    ],
+    "links": [
+      {
+        "label": "Source",
+        "type": "source",
+        "url": "https://lijie-hu.github.io/publications/"
+      }
+    ],
+    "artifacts": [],
+    "sourceOrder": 8,
+    "representative": false,
+    "classificationSource": "title",
+    "classificationConfidence": "medium",
+    "needsReview": false,
+    "notes": ""
+  },
+  {
     "id": "2026-riboloop-a-parameter-efficient-and-interpretable-rna-foundation-model",
     "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model.",
     "authors": "Jiahao Zhang* , Shiyu Jiang*, Xinyue Xu, Jiayuan Ding, Hao Wang, Mohsen Guizani, Fakhreddine (Fakhri) Karray, Le Song, Chenglong Li, Adrian Weller, Yanjun Li†, Lijie Hu† .",
