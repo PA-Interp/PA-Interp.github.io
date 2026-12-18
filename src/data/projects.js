@@ -23,7 +23,7 @@ export const projects = [
     // Text of the card's link; the default is "Project page".
     linkLabel: "Code",
     image: "/assets/projects/worldleak.svg",
-    imageAlt: "A behavior space with the admissible region; the behaviors of two worlds are repaired to the same target inside it",
+    imageAlt: "Two worlds' behavior distributions that nearly coincide, above a behavior space where both worlds are repaired to the same target inside the admissible region",
     area: "large-models",
     // No platform: listed under Other projects.
     platform: ""
