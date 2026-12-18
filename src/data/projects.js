@@ -18,12 +18,12 @@ export const projects = [
     title: "WorldLeak & WorldRepair",
     subtitle: "Behavioral requirements for LLM unlearning: indistinguishability and admissibility",
     description:
-      "An unlearned model can stop stating the protected information and still reveal it through which other answers it prefers. We require its behavior to be indistinguishable between worlds that differ only in that information, and measure this against a shared admissible region of response distributions that rules out leakage, blanket refusal and degenerate output. Bounding WorldLeak certifies (ε, δ)-indistinguishability without a retrained reference model; WorldRepair moves the model toward the closest distribution within that bound under a retain constraint. On TOFU, MUSE News and WMDP it matches strong baselines on native metrics with the lowest WorldLeak and cross-world distinguishability (ICLR 2027).",
+      "An unlearned model can stop stating the protected information yet still reveal it through which other answers it prefers. We require its behavior to be indistinguishable between worlds that differ only in that information: WorldLeak certifies this against a shared admissible region of responses, and WorldRepair moves the model toward the closest admissible target.",
     href: "https://github.com/crayonball/worldleak-code",
     // Text of the card's link; the default is "Project page".
     linkLabel: "Code",
-    image: "/assets/projects/worldleak.svg",
-    imageAlt: "A behavior simplex with a hatched admissible region; two worlds are projected into the same part of it",
+    image: "/assets/projects/worldleak.png",
+    imageAlt: "The paper's projection figure: a behavior simplex in which the current distribution is projected onto the admissible region",
     area: "large-models",
     // No platform: listed under Other projects.
     platform: ""
