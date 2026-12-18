@@ -60,6 +60,11 @@
         "label": "Source",
         "type": "source",
         "url": "https://lijie-hu.github.io/publications/"
+      },
+      {
+        "label": "Code",
+        "type": "code",
+        "url": "https://github.com/crayonball/worldleak-code"
       }
     ],
     "artifacts": [],

@@ -12,5 +12,20 @@ export const projects = [
     area: "science",
     // Platform id from platforms.js; the project is listed under that platform.
     platform: "isd"
+  },
+  {
+    id: "worldleak",
+    title: "WorldLeak & WorldRepair",
+    subtitle: "Behavioral requirements for LLM unlearning: indistinguishability and admissibility",
+    description:
+      "An unlearned model can stop stating the protected information yet still reveal it through which other answers it prefers. We require its behavior to be indistinguishable between worlds that differ only in that information: WorldLeak certifies this against a shared admissible region of responses, and WorldRepair moves the model toward the closest admissible target.",
+    href: "https://github.com/crayonball/worldleak-code",
+    // Text of the card's link; the default is "Project page".
+    linkLabel: "Code",
+    image: "/assets/projects/worldleak.svg",
+    imageAlt: "Two worlds' behavior distributions that nearly coincide, above a behavior space where both worlds are repaired to the same target inside the admissible region",
+    area: "large-models",
+    // No platform: listed under Other projects.
+    platform: ""
   }
 ];
