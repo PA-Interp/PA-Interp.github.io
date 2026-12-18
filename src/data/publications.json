@@ -24,6 +24,16 @@
         "label": "Source",
         "type": "source",
         "url": "https://lijie-hu.github.io/publications/"
+      },
+      {
+        "label": "Paper",
+        "type": "paper",
+        "url": "https://openreview.net/forum?id=77V7BF6UKE"
+      },
+      {
+        "label": "Code",
+        "type": "code",
+        "url": "https://github.com/crayonball/structmuon"
       }
     ],
     "artifacts": [],

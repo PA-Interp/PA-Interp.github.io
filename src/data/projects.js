@@ -27,5 +27,19 @@ export const projects = [
     area: "large-models",
     // No platform: listed under Other projects.
     platform: ""
+  },
+  {
+    id: "structmuon",
+    title: "StructMuon",
+    subtitle: "Compact core communication by reusing Muon history subspaces",
+    description:
+      "Training with Muon across many devices spends much of its bandwidth on gradient synchronization. StructMuon builds the same projection bases on every worker from Muon's own history, so each worker sends only a small core and a few residual entries, using 95.5-99.0% less uplink than Full Muon at matched validation perplexity.",
+    href: "https://github.com/crayonball/structmuon",
+    linkLabel: "Code",
+    image: "/assets/projects/structmuon.svg",
+    imageAlt: "Muon's history gives shared bases U and V; each worker projects its gradient onto them and sends only a small core, plus a Top-k residual, while the remainder stays local as error feedback",
+    area: "systems",
+    // No platform: listed under Other projects.
+    platform: ""
   }
 ];
