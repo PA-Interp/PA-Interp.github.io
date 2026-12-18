@@ -30,7 +30,7 @@ const standalone = projects.filter((project) => !platforms.some((platform) => pl
         <h3>Projects under {platform.title}</h3>
         <ul class="projects">
           {members.map((project) => (
-            <li id={project.id}>
+            <li id={project.id} class:list={[{ wide: project.imageWide }]}>
               <a class="thumb" href={withBase(project.href)} tabindex="-1" aria-hidden="true">
                 <img src={withBase(project.image)} alt="" loading="lazy" decoding="async" />
               </a>
@@ -58,7 +58,7 @@ const standalone = projects.filter((project) => !platforms.some((platform) => pl
         <div class="section-head"><h2>Other projects</h2></div>
         <ul class="projects">
           {standalone.map((project) => (
-            <li id={project.id}>
+            <li id={project.id} class:list={[{ wide: project.imageWide }]}>
               <a class="thumb" href={withBase(project.href)} tabindex="-1" aria-hidden="true">
                 <img src={withBase(project.image)} alt="" loading="lazy" decoding="async" />
               </a>
@@ -125,6 +125,20 @@ const standalone = projects.filter((project) => !platforms.some((platform) => pl
     width: 100%;
   }
 
+  /* A wide figure keeps its own proportions in a wider column. */
+  .projects > li.wide {
+    grid-template-columns: 22rem 1fr;
+  }
+
+  .wide .thumb {
+    aspect-ratio: auto;
+    background: none;
+  }
+
+  .wide .thumb img {
+    height: auto;
+  }
+
   h4 {
     font-family: var(--font-serif);
     font-size: 1.5rem;
@@ -160,6 +174,10 @@ const standalone = projects.filter((project) => !platforms.some((platform) => pl
     .projects > li {
       gap: 1rem;
       grid-template-columns: 6.5rem 1fr;
+    }
+
+    .projects > li.wide {
+      grid-template-columns: 1fr;
     }
 
     h4 {

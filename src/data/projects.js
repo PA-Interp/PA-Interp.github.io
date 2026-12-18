@@ -23,7 +23,9 @@ export const projects = [
     // Text of the card's link; the default is "Project page".
     linkLabel: "Code",
     image: "/assets/projects/worldleak.png",
-    imageAlt: "The paper's projection figure: a behavior simplex in which the current distribution is projected onto the admissible region",
+    // A wide figure: shown at its own proportions instead of a square.
+    imageWide: true,
+    imageAlt: "Overview figure from the paper: indistinguishability, the admissible behavior space, WorldLeak certification, the behavioral audit, and WorldRepair",
     area: "large-models",
     // No platform: listed under Other projects.
     platform: ""
