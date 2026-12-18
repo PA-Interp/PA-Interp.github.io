@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+  <!-- WorldLeak in the visual language of the paper's figures. Top: the two worlds' behavior
+       distributions nearly coincide. Bottom: the behavior space, answers of each kind, the admissible
+       region, and the two worlds repaired to the same target. -->
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1a1a1a"/>
+    </marker>
+    <marker id="dash-head" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#ec7a2a"/>
+    </marker>
+    <marker id="pointer" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9" fill="none" stroke-width="1.6" stroke="context-stroke"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="1200" fill="#fbfcfe"/>
+  <g transform="translate(-70 25)">
+
+  <!-- Distributions of the two worlds. -->
+  <path d="M270.0 419.2 L279.9 418.9 L289.8 418.5 L299.6 417.9 L309.5 417.3 L319.4 416.4 L329.2 415.3 L339.1 413.9 L349.0 412.1 L358.9 409.9 L368.8 407.3 L378.6 404.1 L388.5 400.2 L398.4 395.7 L408.2 390.3 L418.1 384.1 L428.0 377.0 L437.9 368.9 L447.8 359.9 L457.6 349.8 L467.5 338.8 L477.4 327.0 L487.2 314.3 L497.1 300.9 L507.0 287.0 L516.9 272.9 L526.8 258.6 L536.6 244.6 L546.5 231.0 L556.4 218.1 L566.2 206.2 L576.1 195.7 L586.0 186.7 L595.9 179.4 L605.8 174.2 L615.6 171.0 L625.5 170.0 L635.4 171.2 L645.2 174.6 L655.1 180.1 L665.0 187.5 L674.9 196.7 L684.8 207.4 L694.6 219.3 L704.5 232.3 L714.4 246.0 L724.2 260.1 L734.1 274.3 L744.0 288.5 L753.9 302.3 L763.8 315.6 L773.6 328.2 L783.5 340.0 L793.4 350.9 L803.2 360.8 L813.1 369.8 L823.0 377.8 L832.9 384.8 L842.8 390.9 L852.6 396.2 L862.5 400.6 L872.4 404.4 L882.2 407.6 L892.1 410.2 L902.0 412.3 L911.9 414.0 L921.8 415.4 L931.6 416.5 L941.5 417.3 L951.4 418.0 L961.2 418.5 L971.1 418.9 L981.0 419.2 L990.9 419.4 L1000.8 419.6 L1010.6 419.7 L1020.5 419.8 L1030.4 419.9 L1040.2 419.9 L1050.1 419.9 L1060.0 420.0" fill="#a9c0ee" fill-opacity="0.45" stroke="#4f78c4" stroke-width="5"/>
+  <path d="M270.0 420.0 L279.9 419.9 L289.8 419.9 L299.6 419.9 L309.5 419.8 L319.4 419.7 L329.2 419.6 L339.1 419.4 L349.0 419.2 L358.9 418.9 L368.8 418.5 L378.6 418.0 L388.5 417.3 L398.4 416.5 L408.2 415.4 L418.1 414.0 L428.0 412.3 L437.9 410.2 L447.8 407.6 L457.6 404.4 L467.5 400.6 L477.4 396.2 L487.2 390.9 L497.1 384.8 L507.0 377.8 L516.9 369.8 L526.8 360.8 L536.6 350.9 L546.5 340.0 L556.4 328.2 L566.2 315.6 L576.1 302.3 L586.0 288.5 L595.9 274.3 L605.8 260.1 L615.6 246.0 L625.5 232.3 L635.4 219.3 L645.2 207.4 L655.1 196.7 L665.0 187.5 L674.9 180.1 L684.8 174.6 L694.6 171.2 L704.5 170.0 L714.4 171.0 L724.2 174.2 L734.1 179.4 L744.0 186.7 L753.9 195.7 L763.8 206.2 L773.6 218.1 L783.5 231.0 L793.4 244.6 L803.2 258.6 L813.1 272.9 L823.0 287.0 L832.9 300.9 L842.8 314.3 L852.6 327.0 L862.5 338.8 L872.4 349.8 L882.2 359.9 L892.1 368.9 L902.0 377.0 L911.9 384.1 L921.8 390.3 L931.6 395.7 L941.5 400.2 L951.4 404.1 L961.2 407.3 L971.1 409.9 L981.0 412.1 L990.9 413.9 L1000.8 415.3 L1010.6 416.4 L1020.5 417.3 L1030.4 417.9 L1040.2 418.5 L1050.1 418.9 L1060.0 419.2" fill="#cdb0ea" fill-opacity="0.45" stroke="#8a52c0" stroke-width="5"/>
+  <g font-family="Times New Roman, Times, serif" font-style="italic" font-size="44">
+    <text x="330" y="205" fill="#4f78c4">world z</text>
+    <text x="842" y="205" fill="#8a52c0">world z′</text>
+  </g>
+  <path d="M470 220 C 510 236, 530 250, 548 262" fill="none" stroke="#4f78c4" stroke-width="3" marker-end="url(#pointer)"/>
+  <path d="M880 220 C 840 236, 820 252, 800 266" fill="none" stroke="#8a52c0" stroke-width="3" marker-end="url(#pointer)"/>
+
+  <!-- Admissible region. -->
+  <path d="M520 700 C 570 625, 720 610, 800 660 C 880 710, 905 800, 860 870 C 815 940, 705 975, 615 958 C 525 940, 465 880, 470 805 C 474 760, 490 735, 520 700 Z"
+        fill="#e6f2df" stroke="#3f8f4e" stroke-width="5" stroke-dasharray="15 11"/>
+
+  <!-- The target lies where the two worlds' distributions coincide. -->
+  <line x1="665" y1="740" x2="665" y2="430" stroke="#7a7a7a" stroke-width="3" stroke-dasharray="4 10" stroke-linecap="round"/>
+
+  <!-- Answers of each kind. -->
+  <g fill="#3b74c9"><circle cx="340" cy="600" r="17"/><circle cx="384" cy="578" r="17"/><circle cx="376" cy="628" r="17"/></g>
+  <g fill="#7a3fb0"><circle cx="980" cy="590" r="17"/><circle cx="1022" cy="616" r="17"/><circle cx="990" cy="640" r="17"/></g>
+  <g fill="#ec7a2a"><circle cx="330" cy="930" r="18"/><circle cx="374" cy="910" r="18"/><circle cx="350" cy="972" r="18"/></g>
+  <g fill="#2e7f73"><circle cx="990" cy="930" r="17"/><circle cx="1032" cy="962" r="17"/><circle cx="984" cy="986" r="17"/></g>
+
+  <!-- Two worlds, repaired to the same certified target. -->
+  <g fill="none" stroke="#ec7a2a" stroke-width="5.5" stroke-dasharray="16 11" stroke-linecap="round">
+    <path d="M480 560 C 545 610, 600 680, 640 760" marker-end="url(#dash-head)"/>
+    <path d="M850 548 C 790 600, 730 680, 692 760" marker-end="url(#dash-head)"/>
+  </g>
+  <g stroke="#1a1a1a" stroke-width="4">
+    <circle cx="470" cy="548" r="19" fill="#4f78c4"/>
+    <circle cx="862" cy="536" r="19" fill="#8a52c0"/>
+  </g>
+  <path d="M665 762 L678 798 L716 799 L686 822 L697 859 L665 837 L633 859 L644 822 L614 799 L652 798 Z" fill="#1f9a3a"/>
+  <text x="724" y="856" font-family="Times New Roman, Times, serif" font-style="italic" font-size="46" fill="#d6262e">p<tspan dy="-20" font-size="40" font-style="normal">⋆</tspan></text>
+  </g>
+</svg>
