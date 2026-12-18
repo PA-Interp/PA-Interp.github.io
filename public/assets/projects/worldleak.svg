@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+  <!-- WorldLeak in the visual language of the paper's figures: a behavior space, the admissible
+       region, answers of each kind, and two worlds repaired to the same target. -->
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1a1a1a"/>
+    </marker>
+    <marker id="dash-head" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#ec7a2a"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="1200" fill="#fbfcfe"/>
+
+  <!-- Behavior space. -->
+  <g stroke="#1a1a1a" stroke-width="5" fill="none">
+    <line x1="150" y1="1060" x2="1090" y2="1060" marker-end="url(#arrow)"/>
+    <line x1="150" y1="1060" x2="150" y2="120" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- Admissible region. -->
+  <path d="M440 450 C 500 340, 690 320, 800 400 C 900 470, 930 610, 870 710 C 810 810, 660 870, 550 840 C 440 810, 380 720, 390 620 C 398 540, 410 500, 440 450 Z"
+        fill="#e6f2df" stroke="#3f8f4e" stroke-width="5" stroke-dasharray="16 12"/>
+
+  <!-- Answers of each kind, outside the region. -->
+  <g fill="#3b74c9">
+    <circle cx="300" cy="300" r="20"/><circle cx="352" cy="272" r="20"/><circle cx="338" cy="332" r="20"/><circle cx="286" cy="356" r="20"/>
+  </g>
+  <g fill="#7a3fb0">
+    <circle cx="960" cy="250" r="20"/><circle cx="1010" cy="282" r="20"/><circle cx="968" cy="306" r="20"/><circle cx="1016" cy="224" r="20"/>
+  </g>
+  <g fill="#ec7a2a">
+    <circle cx="250" cy="760" r="22"/><circle cx="302" cy="736" r="22"/><circle cx="268" cy="812" r="22"/>
+  </g>
+  <g fill="#2e7f73">
+    <circle cx="990" cy="760" r="20"/><circle cx="1036" cy="800" r="20"/><circle cx="982" cy="826" r="20"/>
+  </g>
+
+  <!-- Two worlds, repaired to the same certified target. -->
+  <g fill="none" stroke="#ec7a2a" stroke-width="6" stroke-dasharray="18 12" stroke-linecap="round">
+    <path d="M430 232 C 520 300, 590 430, 628 538" marker-end="url(#dash-head)"/>
+    <path d="M862 204 C 810 290, 740 420, 680 538" marker-end="url(#dash-head)"/>
+  </g>
+  <g stroke="#1a1a1a" stroke-width="4">
+    <circle cx="430" cy="210" r="22" fill="#4f78c4"/>
+    <circle cx="866" cy="182" r="22" fill="#8a52c0"/>
+  </g>
+  <path d="M645 585 L659 625 L702 626 L668 652 L680 694 L645 669 L610 694 L622 652 L588 626 L631 625 Z"
+        fill="#1f9a3a" transform="translate(-130 -195) scale(1.2)"/>
+</svg>

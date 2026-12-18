@@ -22,10 +22,8 @@ export const projects = [
     href: "https://github.com/crayonball/worldleak-code",
     // Text of the card's link; the default is "Project page".
     linkLabel: "Code",
-    image: "/assets/projects/worldleak.png",
-    // A wide figure: shown at its own proportions instead of a square.
-    imageWide: true,
-    imageAlt: "Overview figure from the paper: indistinguishability, the admissible behavior space, WorldLeak certification, the behavioral audit, and WorldRepair",
+    image: "/assets/projects/worldleak.svg",
+    imageAlt: "A behavior space with the admissible region; the behaviors of two worlds are repaired to the same target inside it",
     area: "large-models",
     // No platform: listed under Other projects.
     platform: ""
