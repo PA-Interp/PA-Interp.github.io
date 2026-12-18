@@ -20,6 +20,7 @@ export const site = {
 };
 
 export function withBase(path) {
+  if (/^[a-z]+:\/\//i.test(path)) return path;
   const base = (import.meta.env.BASE_URL ?? "/").replace(/\/?$/, "/");
   const cleanPath = path.startsWith("/") ? path.slice(1) : path;
   return `${base}${cleanPath}`;
