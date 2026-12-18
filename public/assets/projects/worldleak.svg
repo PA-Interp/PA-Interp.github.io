@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="120 120 960 960" width="960" height="960">
   <!-- The behavior simplex in ink, the admissible region hatched, and two worlds whose
        behavior is projected into the same part of that region (WorldRepair). -->
   <defs>
     <pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
-      <line x1="0" y1="0" x2="0" y2="14" stroke="#2b2724" stroke-width="2.2" stroke-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="14" stroke="#2b2724" stroke-width="3" stroke-opacity="0.6"/>
     </pattern>
     <marker id="head" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
       <path d="M1 1 L10 6 L1 11" fill="none" stroke="#d6334f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -13,37 +13,37 @@
     </clipPath>
   </defs>
 
-  <rect width="1200" height="1200" fill="#f3efea"/>
+  <rect x="0" y="0" width="1200" height="1200" fill="#f3efea"/>
   <g transform="translate(0 35)">
 
   <!-- Faint barycentric grid inside the simplex. -->
-  <g clip-path="url(#simplex)" stroke="#2b2724" stroke-opacity="0.13" stroke-width="2">
+  <g clip-path="url(#simplex)" stroke="#2b2724" stroke-opacity="0.16" stroke-width="3">
     <path d="M170 802 L1030 802 M170 644 L1030 644 M170 486 L1030 486 M170 328 L1030 328"/>
     <path d="M342 960 L686 328 M514 960 L772 486 M686 960 L858 644 M858 960 L944 802"/>
     <path d="M858 960 L514 328 M686 960 L428 486 M514 960 L342 644 M342 960 L256 802"/>
   </g>
 
   <!-- The simplex. -->
-  <path d="M600 170 L1030 960 L170 960 Z" fill="none" stroke="#2b2724" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M600 170 L1030 960 L170 960 Z" fill="none" stroke="#2b2724" stroke-width="7" stroke-linejoin="round"/>
   <g fill="#2b2724">
-    <circle cx="600" cy="170" r="9"/>
-    <circle cx="1030" cy="960" r="9"/>
-    <circle cx="170" cy="960" r="9"/>
+    <circle cx="600" cy="170" r="11"/>
+    <circle cx="1030" cy="960" r="11"/>
+    <circle cx="170" cy="960" r="11"/>
   </g>
 
   <!-- Admissible region C. -->
-  <path d="M610 690 L800 690 L870 860 L555 860 Z" fill="url(#hatch)" stroke="#2b2724" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M610 690 L800 690 L870 860 L555 860 Z" fill="url(#hatch)" stroke="#2b2724" stroke-width="6" stroke-linejoin="round"/>
 
   <!-- Two worlds that differ only in the forgotten data, and their projections into C. -->
-  <g fill="none" stroke="#d6334f" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14">
+  <g fill="none" stroke="#d6334f" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 16">
     <path d="M412 590 C 470 640, 545 700, 622 758" marker-end="url(#head)"/>
     <path d="M565 410 C 615 500, 680 610, 702 738" marker-end="url(#head)"/>
   </g>
-  <g stroke="#2b2724" stroke-width="3.5">
-    <circle cx="412" cy="590" r="17" fill="#d6334f"/>
-    <circle cx="565" cy="410" r="17" fill="#d6334f"/>
-    <circle cx="648" cy="776" r="14" fill="#f3efea"/>
-    <circle cx="706" cy="770" r="14" fill="#f3efea"/>
+  <g stroke="#2b2724" stroke-width="4.5">
+    <circle cx="412" cy="590" r="21" fill="#d6334f"/>
+    <circle cx="565" cy="410" r="21" fill="#d6334f"/>
+    <circle cx="648" cy="776" r="17" fill="#f3efea"/>
+    <circle cx="706" cy="770" r="17" fill="#f3efea"/>
   </g>
   </g>
 </svg>
